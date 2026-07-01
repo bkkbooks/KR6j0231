@@ -1,0 +1,130 @@
+canonical_identifier: bkk:krp/KR6j0231/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0231/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛恐怖集會方廣軌儀觀自在菩薩三世最勝心明王經
+  identifiers:
+    krp: KR6j0231
+    cbeta: T20n1033
+    cbeta_old_id: T20n1033
+    authorityid: CA0001742
+    json_key: T1033
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1033.xml
+    old_id: T20n1033
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0231_000-T.yaml, hash: 'sha256:0abdfe8b912976d002c25df2c7b1d1e588ec5088be98b841e1ac27bae4fb3354'}
+  - {seq: 1, filename: KR6j0231_001-T.yaml, hash: 'sha256:3a2c87647b022f769ec5bb4b10d9a69fb54099909bb35100db69e62228ca02f1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0231_000-T.markers.yaml, hash: 'sha256:d25def4289cc545704b2cb0e36e8456a7a572c8d026855ea74e2b11a5c7d5754'}
+  - {seq: 1, role: markers, filename: assets/KR6j0231_001-T.markers.yaml, hash: 'sha256:64091c7d80e99ae0c7bea8309a75a8e8bdbeb65131dcae507fab4e94bcf9be7d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8906
+  label: '金剛恐怖集會方廣軌儀觀自在
+
+    菩薩三世最勝心明王經'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-1
+    span:
+    - body
+    - 46
+    - 46
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-2
+    span:
+    - body
+    - 997
+    - 997
+  label: 2 成就事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-3
+    span:
+    - body
+    - 1987
+    - 1987
+  label: 3 成就如意寶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-4
+    span:
+    - body
+    - 2395
+    - 2395
+  label: 4 療一切病品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-5
+    span:
+    - body
+    - 2685
+    - 2685
+  label: 5 一切有情敬念品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-6
+    span:
+    - body
+    - 2949
+    - 2949
+  label: 6 義利成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-7
+    span:
+    - body
+    - 3094
+    - 3094
+  label: 7 成就軌儀品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-8
+    span:
+    - body
+    - 3319
+    - 3319
+  label: 8 普通成就品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0231_T_001-mulu-9
+    span:
+    - body
+    - 6549
+    - 6549
+  label: 9 成就心真言品
+  type: mulu
+  level: 1
+hash: sha256:5c13d118a1083f9dd40a7a0f4d2f0d6c2d51f9b22ff8cff4d11a26019845fab6

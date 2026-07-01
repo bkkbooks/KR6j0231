@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0231/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛恐怖集會方廣軌儀觀自在菩薩三世最勝心明王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1033.xml
+    old_id: T20n1033
+hash: sha256:0abdfe8b912976d002c25df2c7b1d1e588ec5088be98b841e1ac27bae4fb3354
