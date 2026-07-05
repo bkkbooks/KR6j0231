@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0231_000.yaml, hash: 'sha256:0abdfe8b912976d002c25df2c7b1d1e588ec5088be98b841e1ac27bae4fb3354'}
-  - {seq: 1, filename: KR6j0231_001.yaml, hash: 'sha256:0558ec23a2e2d7407b090bf39051f04ffbe35142206798a45894ff7fb1d2b719'}
+  - {seq: 1, filename: KR6j0231_001.yaml, hash: 'sha256:3a2c87647b022f769ec5bb4b10d9a69fb54099909bb35100db69e62228ca02f1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0231_001.markers.yaml, hash: 'sha256:ceb7f2da1f0bc488665ba16fd43d4fc415f2f7119a139ecf4362ff8a70041d5c'}
+  - {seq: 0, role: markers, filename: assets/KR6j0231_000.markers.yaml, hash: 'sha256:771ba64117ab5de426f59f30812c2eaa4d7c5935dd9187222440f586bf7aab62'}
+  - {seq: 1, role: markers, filename: assets/KR6j0231_001.markers.yaml, hash: 'sha256:1a6186fde5ab09443c966a3592df2d594069b5d2a43fd8f9a450ec54d2e001dc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -140,7 +141,4 @@ table_of_contents:
   label: 9 成就心真言品
   type: mulu
   level: 1
-hash: sha256:daa386bea3cd7856661222f6e5c5162e0121fc05e931501c0e3e7eb6c35a6d68
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a60d5a41f3a0a526f910ed86e1f7c452d845b02b57efdf4d5ab1de4da986d2e8
